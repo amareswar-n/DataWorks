@@ -1,3 +1,4 @@
+REM "Disk usage "
 @ECHO OFF
 IF "%~1"=="" goto help
 @SETLOCAL ENABLEEXTENSIONS
@@ -45,5 +46,6 @@ echo.
 echo Example:   diskfree.cmd MACHINENAME c:
 echo.
 goto end
+
 
 :end
